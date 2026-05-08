@@ -34,6 +34,12 @@ export default function Home() {
             >
               Live TV
             </button>
+            <button
+              onClick={() => navigate("/contact")}
+              className="text-foreground hover:text-accent transition-colors text-sm font-medium"
+            >
+              Contact
+            </button>
           </div>
         </div>
       </nav>
@@ -157,6 +163,7 @@ export default function Home() {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li><button onClick={() => navigate("/")} className="hover:text-accent transition-colors">Home</button></li>
                 <li><button onClick={() => navigate("/live-tv")} className="hover:text-accent transition-colors">Live TV</button></li>
+                <li><button onClick={() => navigate("/contact")} className="hover:text-accent transition-colors">Contact</button></li>
               </ul>
             </div>
             <div>
